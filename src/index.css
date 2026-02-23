@@ -1,0 +1,16 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 120px; 
+}
+
+/* Optional: make images responsive */
+img {
+  max-width: 100%;
+  display: block;
+}
+
